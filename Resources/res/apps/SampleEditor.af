@@ -1,0 +1,7 @@
+[App]
+Name=Sample Editor
+Executable=/usr/local/bin/SampleEditor
+Category=&Media
+
+[Launcher]
+FileTypes=wav,flac
